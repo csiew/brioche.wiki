@@ -1,16 +1,16 @@
 This roadmap will outline what to expect for future releases at a later date. At the moment, the priority is to implement as many commonly-used UI components as possible to reach a point of some semblance of feature-completeness.
 
-## Component implementation progress
+# Component implementation progress
 
 Components and categories will be added to this list over time.
 
-### Misc
+## Misc
 
 | Component | Status | Notes |
 |---|---|---|
 | AppContainer | In progress | To be moved to page layouts. |
 
-### Controls
+## Controls
 
 | Component | Status | Notes |
 |---|---|---|
@@ -23,14 +23,14 @@ Components and categories will be added to this list over time.
 | Checkbox | Pending | |
 | RadioButton | Pending |  |
 
-### Page Layouts
+## Page Layouts
 
 | Component | Status | Notes |
 |---|---|---|
 | ArticleLayout | Pending | |
 | NavigationLayout | Pending | |
 
-### Fancy Layouts
+## Fancy Layouts
 
 | Component | Status | Notes |
 |---|---|---|
@@ -41,7 +41,7 @@ Components and categories will be added to this list over time.
 | Accordian | Pending | |
 | Timeline | Pending | |
 
-### Utility Layouts
+## Utility Layouts
 
 | Component | Status | Notes |
 |---|---|---|
@@ -49,7 +49,7 @@ Components and categories will be added to this list over time.
 | VStack | Pending | |
 | Grid | Pending | |
 
-### Surfaces
+## Surfaces
 
 | Component | Status | Notes |
 |---|---|---|
