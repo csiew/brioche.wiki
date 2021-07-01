@@ -2,7 +2,7 @@ This roadmap will outline what to expect for future releases at a later date. At
 
 # Component implementation progress
 
-Components and categories will be added to this list over time.
+Components and [component types](https://github.com/csiew/brioche/wiki/Component-Types) will be added to this list over time.
 
 ## Misc
 
@@ -10,7 +10,7 @@ Components and categories will be added to this list over time.
 |---|---|---|
 | AppContainer | In progress | To be moved to page layouts. |
 
-## Controls
+## [Controls](https://github.com/csiew/brioche/wiki/Component-Types#controls)
 
 | Component | Status | Notes |
 |---|---|---|
@@ -23,7 +23,7 @@ Components and categories will be added to this list over time.
 | Checkbox | Pending | |
 | RadioButton | Pending |  |
 
-## Functional Layouts
+## [Functional Layouts](https://github.com/csiew/brioche/wiki/Component-Types#functional-layouts)
 
 | Component | Status | Notes |
 |---|---|---|
@@ -34,14 +34,14 @@ Components and categories will be added to this list over time.
 | Accordian | Pending | |
 | Timeline | Pending | |
 
-## Page Layouts
+## [Page Layouts](https://github.com/csiew/brioche/wiki/Component-Types#page-layouts)
 
 | Component | Status | Notes |
 |---|---|---|
 | ArticleLayout | Pending | |
 | NavigationLayout | Pending | |
 
-## Utility Layouts
+## [Utility Layouts](https://github.com/csiew/brioche/wiki/Component-Types#utility-layouts)
 
 | Component | Status | Notes |
 |---|---|---|
@@ -49,7 +49,7 @@ Components and categories will be added to this list over time.
 | VStack | Pending | |
 | Grid | Pending | |
 
-## Surfaces
+## [Surfaces](https://github.com/csiew/brioche/wiki/Component-Types#surfaces)
 
 | Component | Status | Notes |
 |---|---|---|
