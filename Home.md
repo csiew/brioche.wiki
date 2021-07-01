@@ -4,5 +4,6 @@ Brioche is a barebones UI component library for React. It is a convenient way to
 
 | Page | Description |
 |---|---|
+| [Getting Started](https://github.com/csiew/brioche/wiki/Getting-Started) | How to install and setup a Brioche project. |
 | [Component Types](https://github.com/csiew/brioche/wiki/Component-Types) | Learn about the different component types in Brioche. |
 | [Roadmap](https://github.com/csiew/brioche/wiki/Roadmap) | Learn about future plans for the project. |
