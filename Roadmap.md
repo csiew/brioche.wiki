@@ -19,6 +19,8 @@ Components and [component types](https://github.com/csiew/brioche/wiki/Component
 | SelectableList | In progress | To be moved to fancy layouts. |
 | TabBarItem | In progress | |
 | TabBar | In progress | To be moved to fancy layouts. |
+| TextBox | Pending | |
+| TextAreaBox | Pending | |
 | ToggleSwitch | Pending | |
 | Checkbox | Pending | |
 | RadioButton | Pending |  |
