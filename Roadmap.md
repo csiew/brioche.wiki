@@ -23,14 +23,7 @@ Components and categories will be added to this list over time.
 | Checkbox | Pending | |
 | RadioButton | Pending |  |
 
-## Page Layouts
-
-| Component | Status | Notes |
-|---|---|---|
-| ArticleLayout | Pending | |
-| NavigationLayout | Pending | |
-
-## Fancy Layouts
+## Functional Layouts
 
 | Component | Status | Notes |
 |---|---|---|
@@ -40,6 +33,13 @@ Components and categories will be added to this list over time.
 | RadioButtonList | Pending | |
 | Accordian | Pending | |
 | Timeline | Pending | |
+
+## Page Layouts
+
+| Component | Status | Notes |
+|---|---|---|
+| ArticleLayout | Pending | |
+| NavigationLayout | Pending | |
 
 ## Utility Layouts
 
