@@ -19,63 +19,48 @@
 
 # Roadmap
 
-## Implement core components
+## Versions
+Features planned for version 0.1 are to be implemented and shipped in 0.1.x releases over a period of time.
 
+* [Version 0.1.4](https://github.com/csiew/brioche/wiki/Version-0.1.4)
+
+## Components
 Core [components](https://github.com/csiew/brioche/wiki/Component-Types) are still in the process of being defined.
 
-### [Controls](https://github.com/csiew/brioche/wiki/Component-Types#controls)
-
 | Component | Status | Notes |
 |---|---|---|
-| Button | In progress | |
-| SelectableListItem | In progress | |
-| TabBarItem | In progress | |
-| TabBarSelectableItem | Pending | |
-| TextBox | Pending | |
-| TextAreaBox | Pending | |
-| ToggleSwitch | Pending | |
-| Checkbox | Pending | |
-| RadioButton | Pending |  |
-
-### [Functional Layouts](https://github.com/csiew/brioche/wiki/Component-Types#functional-layouts)
-
-| Component | Status | Notes |
-|---|---|---|
-| PageLayout | In progress | To be renamed to MainSidebarLayout or simply Page; to be moved to page layouts. |
-| SelectableList | In progress | To be renamed to List; to be moved to functional layouts. |
-| TabBar | In progress | To be moved to functional layouts. |
-| Table | Pending | |
-| CheckboxList | Pending | |
-| RadioButtonList | Pending | |
 | Accordian | Pending | |
+| AppContainer | In progress | |
+| ArticleLayout | Pending | |
+| Button | In progress | |
+| Card | In progress | |
+| Checkbox | Pending | |
+| CheckboxList | Pending | |
+| List | In progress | |
+| ListItem | In progress | |
+| Modal | Pending | |
+| Navbar | Pending | |
+| NavigationLayout | Pending | |
+| PageHeader | In progress | |
+| PageLayout | In progress | |
+| RadioButton | Pending |  |
+| RadioButtonList | Pending | |
+| Table | In progress | |
+| TabBar | In progress | |
+| TabBarItem | In progress | |
+| TextAreaBox | In progress | |
+| TextBox | In progress | |
+| ToggleSwitch | Pending | |
+| Toolbar | In progress | |
 | Timeline | Pending | |
 
-### [Page Layouts](https://github.com/csiew/brioche/wiki/Component-Types#page-layouts)
+## Layouts
 
 | Component | Status | Notes |
 |---|---|---|
-| AppContainer | In progress | To be moved to page layouts. |
-| ArticleLayout | Pending | |
-| NavigationLayout | Pending | |
-
-### [Utility Layouts](https://github.com/csiew/brioche/wiki/Component-Types#utility-layouts)
-
-| Component | Status | Notes |
-|---|---|---|
+| Grid | Pending | |
 | HStack | Pending | |
 | VStack | Pending | |
-| Grid | Pending | |
-
-### [Surfaces](https://github.com/csiew/brioche/wiki/Component-Types#surfaces)
-
-| Component | Status | Notes |
-|---|---|---|
-| Card | In progress | |
-| PageHeader | In progress | |
-| Toolbar | In progress | |
-| Navbar | Pending | |
-| Modal | Pending | |
-
 
 ## Standardize component and property naming convention
 
@@ -90,9 +75,3 @@ TBA
 ## Document all components (and variants) and CSS
 
 TBA
-
-
-# Known Issues
-
-| Issue | Status | Notes |
-|---|---|---|
