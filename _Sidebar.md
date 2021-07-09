@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/csiew/brioche/wiki/Home)
 * [Getting Started](https://github.com/csiew/brioche/wiki/Getting-Started)
+* [Changelogs](https://github.com/csiew/brioche/wiki/Changelogs)
 * [Roadmap](https://github.com/csiew/brioche/wiki/Roadmap)
 
 # Featured
