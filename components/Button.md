@@ -21,3 +21,45 @@ import Button from "brioche";
 | `style` | `object` | Pass a run-of-the-mill React-style styling objects. | `{ fontSize: "24px" }` |
 | `to` | `string` | Pass the path to a routed component in your app. | `"/about"` |
 | `tooltip` | `string` | Contents of tooltip when hovering over the button. | `"Show all items"` |
+
+# Variants
+
+## Hyperlink buttons
+
+A button can be transformed into a hyperlink button by using the `href` and `openInNewTab` (optional) props.
+
+```js
+<Button
+  label="ABC News"
+  tooltip="Visit ABC News"
+  href="https://abc.net.au/news"
+  openInNewTab
+/>
+```
+
+## Router NavLink buttons
+
+A button can be transformed into a React Router NavLink button by using the `to` and `exact` (optional) props.
+
+```js
+<Button
+  label="Portfolio"
+  tooltip="View my portfolio"
+  to="/portfolio"
+  exact
+/>
+```
+
+## Rounded icon buttons
+
+Rounded buttons with icons are commonplace throughout UIs. They could be used for buttons that function as a call-to-action, such as to add a new item to a list, or refresh data. To define such a button you should use the `round` and `iconOnly` props.
+
+```js
+<Button
+  label={<MdRefresh size="1.5rem" />}
+  tooltip="Refresh this list"
+  onClick={refreshCallback}
+  round
+  iconOnly
+/>
+```
