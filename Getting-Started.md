@@ -17,7 +17,7 @@ import { Router } from 'react-router';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
-import "brioche/dist/App.css";
+import 'brioche/dist/App.css';
 
 const history = createBrowserHistory();
 
@@ -36,6 +36,8 @@ reportWebVitals();
 3. Import `AppContainer` into `App.js`. Replace the root element with it. It is recommended to encapsulate all page content within `main` tags, and place the `Switch` and `Route` components (from `react-router-dom`) within it. For example:
 
 ```js
+import { AppContainer } from 'brioche';
+
 function App() {
   return (
     <AppContainer>

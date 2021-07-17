@@ -2,7 +2,7 @@ Buttons could function as triggers for actions or as links.
 
 # Import
 ```js
-import Button from "brioche";
+import { Button } from 'brioche';
 ```
 
 # Props

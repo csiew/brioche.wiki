@@ -23,6 +23,7 @@
 Features planned for version 0.1 are to be implemented and shipped in 0.1.x releases over a period of time.
 
 * [Version 0.1.4](https://github.com/csiew/brioche/wiki/Version-0.1.4)
+* [Version 0.1.5](https://github.com/csiew/brioche/wiki/Version-0.1.5)
 
 ## Components
 Core [components](https://github.com/csiew/brioche/wiki/Component-Types) are still in the process of being defined.
